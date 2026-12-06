@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CASEFILE | Cyber Intelligence</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+        <h1>CASEFILE</h1>
+        <p>CYBER INTELLIGENCE OPERATIONS CENTRE</p>
+    </header>
+
+
+    <!-- NAVIGATION BAR -->
+
+    <nav>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#investigation-area">Investigations</a>
+        <a href="#evidence">Evidence Lab</a>
+        <a href="#intelligence">Intelligence</a>
+        <a href="#reports">Reports</a>
+        <a href="#document-intelligence">Document Analysis</a>
+    </nav>
+
+
+    <!-- MAIN DASHBOARD -->
+
+    <main id="dashboard" class="dashboard">
+
+        <div class="command-layout">
+
+            <!-- LEFT COMMAND PANEL -->
+
+            <aside class="side-console left-console">
+
+                <p class="eyebrow">LIVE SIMULATION</p>
+                <h3>THREAT RADAR</h3>
+
+                <div class="radar">
+                    <div class="radar-sweep"></div>
+                    <span class="radar-point point-one"></span>
+                    <span class="radar-point point-two"></span>
+                    <span class="radar-point point-three"></span>
+                </div>
+
+                <p class="side-label">SIGNAL MONITOR</p>
+
+                <div class="signal-bars">
+                    <span style="--level:40%"></span>
+                    <span style="--level:75%"></span>
+                    <span style="--level:55%"></span>
+                    <span style="--level:90%"></span>
+                    <span style="--level:65%"></span>
+                </div>
+
+                <p class="side-small">SIMULATED SIGNAL DATA</p>
+
+                <div class="side-divider"></div>
+
+                <p class="side-label">SECURITY STATUS</p>
+                <p class="side-indicator">● SYSTEM ACTIVE</p>
+                <p class="side-indicator">● MONITORING MODE</p>
+
+            </aside>
+
+
+            <!-- CENTRAL DASHBOARD -->
+
+            <div class="command-main">
+
+                <section class="dashboard-hero">
+
+                    <div>
+                        <p class="eyebrow">
+                            CYBER INTELLIGENCE / COMMAND CENTRE
+                        </p>
+
+                        <h2>WELCOME, INVESTIGATOR.</h2>
+
+                        <p>
+                            Monitor incidents. Examine evidence.
+                            Build intelligence.
+                        </p>
+                    </div>
+
+                    <div class="hero-tag">
+                        <span class="status-dot"></span>
+                        EDUCATIONAL SIMULATION
+                    </div>
+
+                </section>
+
+
+                <!-- 1. SYSTEM STATUS -->
+
+                <section class="dashboard-panel">
+
+                    <div class="section-heading">
+                        <div>
+                            <p class="eyebrow">01 / SYSTEM MONITOR</p>
+                            <h3>SYSTEM STATUS</h3>
+                        </div>
+
+                        <span class="panel-label">LOCAL ENVIRONMENT</span>
+                    </div>
+
+                    <div class="status-grid">
+
+                        <div class="status-card">
+                            <span class="status-dot"></span>
+
+                            <div>
+                                <p class="status-name">FRONTEND</p>
+                                <h3>ONLINE</h3>
+                                <p class="status-note">
+                                    Dashboard interface loaded
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="status-card">
+                            <span class="status-dot"></span>
+
+                            <div>
+                                <p class="status-name">BACKEND</p>
+                                <h3>LOCAL SERVER</h3>
+                                <p class="status-note">
+                                    Runs through localhost:3000
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="status-card demo-status">
+                            <span class="status-dot warning-dot"></span>
+
+                            <div>
+                                <p class="status-name">AI ASSISTANT</p>
+                                <h3>DEMO MODE</h3>
+                                <p class="status-note">
+                                    Live AI may be unavailable
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+
+                <!-- 2. NETWORK ACTIVITY -->
+
+                <section class="dashboard-panel">
+
+                    <div class="section-heading">
+                        <div>
+                            <p class="eyebrow">02 / NETWORK MONITOR</p>
+                            <h3>NETWORK ACTIVITY</h3>
+                        </div>
+
+                        <span class="panel-label">ILLUSTRATIVE DATA</span>
+                    </div>
+
+                    <div class="network-chart">
+
+                        <div class="chart-info">
+                            <span>SIMULATED ACTIVITY LEVEL</span>
+                            <span>LAST 12 INTERVALS</span>
+                        </div>
+
+                        <div class="chart-bars"
+                             aria-label="Illustrative network activity graph">
+
+                            <span style="--bar-height:35%"></span>
+                            <span style="--bar-height:55%"></span>
+                            <span style="--bar-height:42%"></span>
+                            <span style="--bar-height:75%"></span>
+                            <span style="--bar-height:48%"></span>
+                            <span style="--bar-height:88%"></span>
+                            <span style="--bar-height:62%"></span>
+                            <span style="--bar-height:40%"></span>
+                            <span style="--bar-height:70%"></span>
+                            <span style="--bar-height:52%"></span>
+                            <span style="--bar-height:95%"></span>
+                            <span style="--bar-height:60%"></span>
+
+                        </div>
+
+                        <div class="chart-axis">
+                            <span>INTERVAL 01</span>
+                            <span>INTERVAL 06</span>
+                            <span>INTERVAL 12</span>
+                        </div>
+
+                        <p class="chart-disclaimer">
+                            Demo visualization only — not connected to live network traffic.
+                        </p>
+
+                    </div>
+                </section>
+
+
+                <!-- 3. INVESTIGATION STATISTICS -->
+
+                <section class="dashboard-panel">
+
+                    <div class="section-heading">
+                        <div>
+                            <p class="eyebrow">03 / CASE OVERVIEW</p>
+                            <h3>INVESTIGATION STATISTICS</h3>
+                        </div>
+
+                        <span class="panel-label">CURRENT PROJECT DATA</span>
+                    </div>
+
+                    <div class="stats-grid">
+
+                        <div class="stat-card">
+                            <p>TOTAL CASES</p>
+                            <h2>02</h2>
+                            <span>Investigation files</span>
+                        </div>
+
+                        <div class="stat-card">
+                            <p>OPEN CASES</p>
+                            <h2>02</h2>
+                            <span>Awaiting review</span>
+                        </div>
+
+                        <div class="stat-card">
+                            <p>EVIDENCE FILES</p>
+                            <h2>02</h2>
+                            <span>Case evidence records</span>
+                        </div>
+
+                        <div class="stat-card">
+                            <p>CASE REPORTS</p>
+                            <h2>02</h2>
+                            <span>Available report files</span>
+                        </div>
+
+                    </div>
+                </section>
+
+
+                <!-- 4. THREAT LEVEL -->
+
+                <section class="dashboard-panel">
+
+                    <div class="section-heading">
+                        <div>
+                            <p class="eyebrow">04 / THREAT ASSESSMENT</p>
+                            <h3>THREAT-LEVEL INDICATORS</h3>
+                        </div>
+
+                        <span class="panel-label">SIMULATED ASSESSMENT</span>
+                    </div>
+
+                    <div class="threat-list">
+
+                        <div class="threat-item">
+                            <div>
+                                <h4>CF-001 / SUSPICIOUS EMAIL</h4>
+                                <p>Phishing awareness simulation</p>
+                            </div>
+
+                            <span class="threat-medium">MEDIUM</span>
+                        </div>
+
+                        <div class="threat-item">
+                            <div>
+                                <h4>CF-002 / UNKNOWN LOGIN ALERT</h4>
+                                <p>Account security simulation</p>
+                            </div>
+
+                            <span class="threat-high">HIGH</span>
+                        </div>
+
+                    </div>
+
+                    <p class="chart-disclaimer">
+                        Educational demo classifications, not verified security findings.
+                    </p>
+
+                </section>
+
+
+                <!-- 5. RECENT ACTIVITY -->
+
+                <section class="dashboard-panel">
+
+                    <div class="section-heading">
+                        <div>
+                            <p class="eyebrow">05 / SYSTEM LOG</p>
+                            <h3>RECENT ACTIVITY</h3>
+                        </div>
+
+                        <span class="panel-label">DEMO EVENT FEED</span>
+                    </div>
+
+                    <div class="activity-feed">
+
+                        <div class="activity-entry">
+                            <span class="activity-time">LOG 001</span>
+                            <span class="activity-message">
+                                CASEFILE dashboard initialized.
+                            </span>
+                            <span class="activity-tag">SYSTEM</span>
+                        </div>
+
+                        <div class="activity-entry">
+                            <span class="activity-time">LOG 002</span>
+                            <span class="activity-message">
+                                Investigation file CF-001 available.
+                            </span>
+                            <span class="activity-tag">CASE</span>
+                        </div>
+
+                        <div class="activity-entry">
+                            <span class="activity-time">LOG 003</span>
+                            <span class="activity-message">
+                                Investigation file CF-002 available.
+                            </span>
+                            <span class="activity-tag">CASE</span>
+                        </div>
+
+                        <div class="activity-entry">
+                            <span class="activity-time">LOG 004</span>
+                            <span class="activity-message">
+                                Evidence and report modules ready for review.
+                            </span>
+                            <span class="activity-tag">MODULE</span>
+                        </div>
+
+                    </div>
+                </section>
+
+
+                <!-- FOUR DASHBOARD MODULES -->
+
+                <section class="dashboard-panel">
+
+                    <div class="section-heading">
+                        <div>
+                            <p class="eyebrow">06 / OPERATIONS</p>
+                            <h3>INTELLIGENCE MODULES</h3>
+                        </div>
+
+                        <span class="panel-label">SELECT MODULE</span>
+                    </div>
+
+                    <div class="cards module-grid">
+
+                        <div class="card module-card"
+                             onclick="openInvestigations()">
+
+                            <span class="module-number">01 /</span>
+                            <h3>INVESTIGATIONS</h3>
+                            <p>Examine reported cyber incidents.</p>
+                            <span class="module-link">OPEN MODULE →</span>
+
+                        </div>
+
+                        <div class="card module-card"
+                             onclick="openEvidenceLab()">
+
+                            <span class="module-number">02 /</span>
+                            <h3>EVIDENCE LAB</h3>
+                            <p>Review digital evidence.</p>
+                            <span class="module-link">OPEN MODULE →</span>
+
+                        </div>
+
+                        <div class="card module-card"
+                             onclick="openIntelligence()">
+
+                            <span class="module-number">03 /</span>
+                            <h3>INTELLIGENCE</h3>
+                            <p>Analyse incident information.</p>
+                            <span class="module-link">OPEN MODULE →</span>
+
+                        </div>
+
+                        <div class="card module-card"
+                             onclick="openReports()">
+
+                            <span class="module-number">04 /</span>
+                            <h3>REPORTS</h3>
+                            <p>View investigation reports.</p>
+                            <span class="module-link">OPEN MODULE →</span>
+
+                        </div>
+
+                    </div>
+                </section>
+
+            </div>
+
+
+            <!-- RIGHT COMMAND PANEL -->
+
+            <aside class="side-console right-console">
+
+                <p class="eyebrow">NETWORK VIEW</p>
+                <h3>NODE MAP</h3>
+
+                <div class="network-map">
+
+                    <span class="node node-centre"></span>
+                    <span class="node node-a"></span>
+                    <span class="node node-b"></span>
+                    <span class="node node-c"></span>
+                    <span class="node node-d"></span>
+
+                    <span class="node-line line-a"></span>
+                    <span class="node-line line-b"></span>
+                    <span class="node-line line-c"></span>
+                    <span class="node-line line-d"></span>
+
+                </div>
+
+                <p class="side-label">ACTIVITY MONITOR</p>
+
+                <div class="mini-graph">
+                    <span style="--level:35%"></span>
+                    <span style="--level:70%"></span>
+                    <span style="--level:50%"></span>
+                    <span style="--level:90%"></span>
+                    <span style="--level:60%"></span>
+                    <span style="--level:80%"></span>
+                </div>
+
+                <p class="side-small">ILLUSTRATIVE DATA ONLY</p>
+
+                <div class="side-divider"></div>
+
+                <p class="side-label">NETWORK STATUS</p>
+                <p class="side-indicator">● LOCAL SIMULATION</p>
+                <p class="side-indicator">● DEMO ENVIRONMENT</p>
+
+            </aside>
+
+        </div>
+
+
+        <!-- INVESTIGATIONS -->
+
+        <section id="investigation-area" class="content-section">
+
+            <h2>INVESTIGATION FILES</h2>
+            <p>AVAILABLE CASES</p>
+
+            <div class="card case-card" onclick="openCase001(this)">
+
+                <h3>CASE 001 — SUSPICIOUS EMAIL</h3>
+                <p>Status: OPEN</p>
+                <p>Type: Phishing Awareness Simulation</p>
+
+                <p>
+                    A fictional employee receives an unusual
+                    email requesting account verification.
+                </p>
+
+                <p>CLICK TO EXAMINE CASE →</p>
+
+            </div>
+
+            <div class="card case-card" onclick="openCase002(this)">
+
+                <h3>CASE 002 — UNKNOWN LOGIN ALERT</h3>
+                <p>Status: OPEN</p>
+                <p>Type: Account Security Simulation</p>
+
+                <p>
+                    A fictional user receives an alert about
+                    an unfamiliar sign-in attempt.
+                </p>
+
+                <p>CLICK TO EXAMINE CASE →</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- CASE EXAMINATION PANEL -->
+
+        <section id="case-details" class="content-section" hidden>
+
+            <h2>CASE EXAMINATION</h2>
+
+            <div class="card">
+
+                <h3 id="case-title"></h3>
+                <p id="case-id"></p>
+                <p id="case-category"></p>
+                <p id="case-status"></p>
+
+                <hr>
+
+                <h3>INCIDENT DESCRIPTION</h3>
+                <p id="case-description"></p>
+
+                <hr>
+
+                <h3>EVIDENCE REVIEW</h3>
+                <div id="evidence-list"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- EVIDENCE LAB -->
+
+        <section id="evidence" class="content-section">
+
+            <h2>EVIDENCE LAB</h2>
+            <p>SELECT A CASE TO REVIEW ITS EVIDENCE.</p>
+
+            <div class="card case-card" onclick="showEvidence001(this)">
+
+                <h3>CASE 001 — SUSPICIOUS EMAIL</h3>
+                <p>Evidence file: CF-001</p>
+                <p>CLICK TO REVIEW EVIDENCE →</p>
+
+            </div>
+
+            <div class="card case-card" onclick="showEvidence002(this)">
+
+                <h3>CASE 002 — UNKNOWN LOGIN ALERT</h3>
+                <p>Evidence file: CF-002</p>
+                <p>CLICK TO REVIEW EVIDENCE →</p>
+
+            </div>
+
+            <div id="evidence-details" class="card" hidden>
+
+                <h3 id="evidence-title"></h3>
+                <div id="evidence-content"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INTELLIGENCE CENTRE -->
+
+        <section id="intelligence" class="content-section">
+
+            <h2>INTELLIGENCE CENTRE</h2>
+            <p>SELECT A CASE TO VIEW ITS ANALYSIS.</p>
+
+            <div class="card case-card" onclick="showIntelligence001(this)">
+
+                <h3>CASE 001 — SUSPICIOUS EMAIL</h3>
+                <p>Intelligence file: CF-001</p>
+                <p>CLICK TO ANALYSE →</p>
+
+            </div>
+
+            <div class="card case-card" onclick="showIntelligence002(this)">
+
+                <h3>CASE 002 — UNKNOWN LOGIN ALERT</h3>
+                <p>Intelligence file: CF-002</p>
+                <p>CLICK TO ANALYSE →</p>
+
+            </div>
+
+            <div id="intelligence-details" class="card" hidden>
+
+                <h3 id="intelligence-title"></h3>
+                <div id="intelligence-content"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- REPORTS CENTRE -->
+
+        <section id="reports" class="content-section">
+
+            <h2>INVESTIGATION REPORTS</h2>
+            <p>SELECT A CASE TO VIEW ITS REPORT.</p>
+
+            <div class="card case-card" onclick="showReport001(this)">
+
+                <h3>CASE 001 — SUSPICIOUS EMAIL</h3>
+                <p>Report ID: CF-001</p>
+                <p>CLICK TO VIEW REPORT →</p>
+
+            </div>
+
+            <div class="card case-card" onclick="showReport002(this)">
+
+                <h3>CASE 002 — UNKNOWN LOGIN ALERT</h3>
+                <p>Report ID: CF-002</p>
+                <p>CLICK TO VIEW REPORT →</p>
+
+            </div>
+
+            <div id="report-details" class="card" hidden>
+
+                <h3 id="report-title"></h3>
+                <div id="report-content"></div>
+
+            </div>
+
+
+            <!-- AI REPORT GENERATOR -->
+
+            <div class="card" id="ai-report-generator">
+
+                <h3>AI INVESTIGATION REPORT GENERATOR</h3>
+                <p>GENERATE A STRUCTURED REPORT FROM A CASE FILE.</p>
+
+                <label for="report-case-select">SELECT CASE</label>
+
+                <select id="report-case-select">
+                    <option value="">-- SELECT INVESTIGATION CASE --</option>
+                    <option value="CF-001">CF-001 — SUSPICIOUS EMAIL</option>
+                    <option value="CF-002">CF-002 — UNKNOWN LOGIN ALERT</option>
+                </select>
+
+                <button
+                    type="button"
+                    id="generate-report-button"
+                    onclick="generateInvestigationReport()"
+                >
+                    GENERATE AI REPORT →
+                </button>
+
+                <p id="report-generation-status">READY TO GENERATE REPORT</p>
+
+            </div>
+
+            <div id="generated-report-results" class="card" hidden>
+                <h3 id="generated-report-title">GENERATED INVESTIGATION REPORT</h3>
+                <div id="generated-report-output"></div>
+            </div>
+
+        </section>
+
+
+        <!-- DOCUMENT INTELLIGENCE -->
+
+        <section id="document-intelligence" class="content-section">
+
+            <h2>DOCUMENT INTELLIGENCE</h2>
+            <p>UPLOAD OR PROVIDE TEXT FOR CYBER INTELLIGENCE ANALYSIS.</p>
+
+            <div class="card">
+
+                <h3>DOCUMENT INPUT</h3>
+
+                <label for="document-file">UPLOAD A TEXT FILE (.TXT)</label>
+                <input
+                    type="file"
+                    id="document-file"
+                    accept=".txt,text/plain"
+                >
+
+                <p>OR PASTE INVESTIGATION NOTES</p>
+
+                <textarea
+                    id="document-text"
+                    placeholder="Paste investigation notes or document content here..."
+                    rows="8"
+                ></textarea>
+
+                <button
+                    type="button"
+                    id="analyse-document-button"
+                    onclick="analyseDocument()"
+                >
+                    ANALYSE DOCUMENT →
+                </button>
+
+                <p id="document-status">READY FOR DOCUMENT INPUT</p>
+
+            </div>
+
+            <div id="document-results" class="card" hidden>
+                <h3>INTELLIGENCE ANALYSIS</h3>
+                <div id="document-analysis-output"></div>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- JAVASCRIPT CONNECTION -->
+
+    <script src="script.js"></script>
+
+
+    <!-- CASEFILE AI ASSISTANT -->
+
+    <section id="casefile-ai">
+
+        <input
+            type="text"
+            id="ai-question"
+            placeholder="Ask CASEFILE AI a question..."
+        >
+
+        <button id="ai-send-button" onclick="askCasefileAI()">
+            SEND MESSAGE →
+        </button>
+
+        <div id="ai-response"></div>
+
+    </section>
+
+</body>
+</html>
